@@ -1,0 +1,27 @@
+{
+  "ranking": [
+    {
+      "model": "Phi-4-mini-instruct",
+      "correct": 273,
+      "accuracy": 0.91,
+      "invalid": 1,
+      "mean_tokens": 222.5
+    },
+    {
+      "model": "Qwen2.5-3B-Instruct",
+      "correct": 242,
+      "accuracy": 0.8066666666666666,
+      "invalid": 20,
+      "mean_tokens": 303.8
+    },
+    {
+      "model": "Llama-3.2-3B-Instruct",
+      "correct": 211,
+      "accuracy": 0.7033333333333334,
+      "invalid": 19,
+      "mean_tokens": 230.6
+    }
+  ],
+  "selected_model": "Phi-4-mini-instruct",
+  "tie_break_used": false
+}

@@ -1,0 +1,182 @@
+[
+  {
+    "model_name": "microsoft/Phi-4-mini-instruct",
+    "question_id": 0,
+    "seed": 42,
+    "reference": "18",
+    "batch_time_seconds": 16.35,
+    "memory_before_generation_gb": 7.15,
+    "peak_gpu_memory_gb": 7.53,
+    "unique_extracted_answers": 1,
+    "samples": [
+      {
+        "sample_id": 0,
+        "response": "First, we need to calculate how many eggs Janet sells at the farmers' market every day.\n\n1. Janet's ducks lay 16 eggs per day.\n2. Janet eats 3 eggs for breakfast each day.\n3. Janet bakes muffins using 4 eggs each day.\n\nFirst, subtract the eggs Janet eats from the total eggs laid:\n16 eggs - 3 eggs = 13 eggs\n\nNext, subtract the eggs Janet uses for baking muffins:\n13 eggs - 4 eggs = 9 eggs\n\nJanet sells 9 eggs at the farmers' market each day.\n\nFinally, calculate the total amount of money Janet makes from selling these eggs:\n9 eggs * $2 per egg = $18\n\nFINAL ANSWER: 18",
+        "tokens": 149,
+        "truncated": false,
+        "extracted_answer": "18",
+        "extraction_method": "final_answer"
+      },
+      {
+        "sample_id": 1,
+        "response": "Let's solve this step-by-step:\n\n1. Total number of eggs laid per day: 16\n2. Eggs eaten by Janet for breakfast: 3\n3. Eggs used for baking muffins: 4\n\nFirst, we need to find out how many eggs are left after Janet eats some and uses some for baking muffins.\n\nEggs left = Total eggs laid - Eggs eaten - Eggs used for baking muffins\nEggs left = 16 - 3 - 4\nEggs left = 9\n\nJanet sells the remaining eggs at the farmers' market for $2 per egg.\n\nTo find out how much Janet makes every day at the farmers' market, we multiply the number of eggs left by the price per egg.\n\nDaily earnings = Eggs left * Price per egg\nDaily earnings = 9 * $2\nDaily earnings = $18\n\nFINAL ANSWER: 18",
+        "tokens": 180,
+        "truncated": false,
+        "extracted_answer": "18",
+        "extraction_method": "final_answer"
+      },
+      {
+        "sample_id": 2,
+        "response": "To solve Janet's problem, we need to follow these steps:\n\n1. Determine the total number of eggs laid by Janet’s ducks each day.\n2. Subtract the number of eggs Janet eats and uses for baking muffins.\n3. Calculate the number of eggs sold at the farmers' market.\n4. Determine the earnings from selling the eggs at the farmers' market.\n\nStep 1: Total number of eggs laid per day\nJanet’s ducks lay 16 eggs per day.\n\nStep 2: Subtract the eggs Janet eats and uses for baking\nJanet eats 3 eggs in the morning and uses 4 eggs to bake muffins.\nTotal eggs used by Janet = 3 (eaten) + 4 (baked) = 7 eggs\n\nStep 3: Calculate the number of eggs sold at the farmers' market\nNumber of eggs sold = Total eggs laid - Eggs used by Janet\nNumber of eggs sold = 16 - 7 = 9 eggs\n\nStep 4: Determine the earnings from selling the eggs\nJanet sells each egg at the farmers' market for $2.\nEarnings = Number of eggs sold * Price per egg\nEarnings = 9 * 2 = $18\n\nFINAL ANSWER: 18",
+        "tokens": 256,
+        "truncated": false,
+        "extracted_answer": "18",
+        "extraction_method": "final_answer"
+      },
+      {
+        "sample_id": 3,
+        "response": "To determine how much Janet makes every day at the farmers' market, we need to follow these steps:\n\n1. Calculate the total number of eggs laid by Janet's ducks each day.\n   \\[\n   \\text{Total eggs per day} = 16\n   \\]\n\n2. Subtract the number of eggs Janet eats for breakfast every morning.\n   \\[\n   \\text{Eggs left for selling} = 16 - 3 = 13\n   \\]\n\n3. Subtract the number of eggs Janet uses to bake muffins every day.\n   \\[\n   \\text{Eggs left for selling} = 13 - 4 = 9\n   \\]\n\n4. Calculate the revenue from selling the remaining eggs at the farmers' market.\n   \\[\n   \\text{Revenue per egg} = 2 \\text{ dollars}\n   \\]\n   \\[\n   \\text{Total revenue} = 9 \\times 2 = 18 \\text{ dollars}\n   \\]\n\nFinal answer:\n\\[\n\\text{FINAL ANSWER: 18}\n\\]",
+        "tokens": 223,
+        "truncated": false,
+        "extracted_answer": "18",
+        "extraction_method": "final_answer"
+      },
+      {
+        "sample_id": 4,
+        "response": "To find out how much Janet makes every day at the farmers' market, we can follow these steps:\n\n1. Determine the total number of eggs laid by the ducks each day.\n2. Subtract the number of eggs Janet eats and uses for baking muffins.\n3. Calculate the number of eggs left to sell.\n4. Multiply the number of eggs left by the selling price per egg.\n\nLet's break this down step by step.\n\n1. The ducks lay 16 eggs per day.\n   Total eggs laid daily = 16\n\n2. Janet eats 3 eggs for breakfast and uses 4 eggs for baking muffins.\n   Eggs eaten and used = 3 (breakfast) + 4 (muffins) = 7\n\n3. Subtract the number of eggs Janet eats and uses from the total number of eggs laid.\n   Eggs left to sell = 16 (total eggs) - 7 (eaten and used) = 9\n\n4. Janet sells each remaining egg for $2.\n   Total money made = 9 (eggs left to sell) * $2 (per egg) = $18\n\nFINAL ANSWER: 18",
+        "tokens": 236,
+        "truncated": false,
+        "extracted_answer": "18",
+        "extraction_method": "final_answer"
+      },
+      {
+        "sample_id": 5,
+        "response": "To determine how much Janet makes every day at the farmers' market, we need to follow these steps:\n\n1. Calculate the total number of eggs laid by the ducks per day.\n2. Subtract the number of eggs Janet eats for breakfast.\n3. Subtract the number of eggs Janet uses to bake muffins.\n4. Multiply the remaining number of eggs by the selling price per egg.\n\nLet's go step by step:\n\n**Step 1: Total number of eggs laid by the ducks per day.**\nJanet's ducks lay 16 eggs per day.\n\n**Step 2: Subtract the number of eggs Janet eats for breakfast.**\nJanet eats 3 eggs for breakfast.\nRemaining eggs after breakfast = 16 - 3 = 13 eggs\n\n**Step 3: Subtract the number of eggs Janet uses to bake muffins.**\nJanet uses 4 eggs to bake muffins.\nRemaining eggs after baking muffins = 13 - 4 = 9 eggs\n\n**Step 4: Multiply the remaining number of eggs by the selling price per egg.**\nJanet sells each remaining egg for $2.\nTotal earnings per day = 9 eggs * $2 per egg = $18\n\nTherefore, the final answer is:\nFINAL ANSWER: 18",
+        "tokens": 257,
+        "truncated": false,
+        "extracted_answer": "18",
+        "extraction_method": "final_answer"
+      }
+    ]
+  },
+  {
+    "model_name": "microsoft/Phi-4-mini-instruct",
+    "question_id": 1,
+    "seed": 43,
+    "reference": "3",
+    "batch_time_seconds": 11.77,
+    "memory_before_generation_gb": 7.15,
+    "peak_gpu_memory_gb": 7.43,
+    "unique_extracted_answers": 1,
+    "samples": [
+      {
+        "sample_id": 0,
+        "response": "To solve this problem, we need to determine the amount of blue and white fiber bolts used in making the robe and then add them together.\n\n1. First, we know that the robe takes 2 bolts of blue fiber.\n\n2. Next, we are told that it takes half as much white fiber as blue fiber. To find out how many bolts of white fiber are needed, we take half of the amount of blue fiber:\n   \\[\n   \\text{White fiber bolts} = \\frac{1}{2} \\times 2 = 1\n   \\]\n\n3. Now, we add the bolts of blue fiber and white fiber together to find the total number of bolts required:\n   \\[\n   \\text{Total bolts} = 2 \\, (\\text{blue}) + 1 \\, (\\text{white}) = 3\n   \\]\n\nTherefore, the total number of bolts needed to make the robe is:\nFINAL ANSWER: 3",
+        "tokens": 198,
+        "truncated": false,
+        "extracted_answer": "3",
+        "extraction_method": "final_answer"
+      },
+      {
+        "sample_id": 1,
+        "response": "To find the total number of bolts of fiber needed to make the robe, we need to consider both the blue and white fiber.\n\n1. The problem states that the robe takes 2 bolts of blue fiber.\n2. It also states that the white fiber needed is half of the blue fiber. Since 2 bolts of blue fiber are needed, half of that amount is:\n   \\[\n   \\text{White fiber} = \\frac{2}{2} = 1 \\text{ bolt}\n   \\]\n\n3. Now, we add the bolts of blue fiber and the bolts of white fiber to get the total number of bolts needed:\n   \\[\n   \\text{Total bolts} = 2 \\text{ (blue fiber)} + 1 \\text{ (white fiber)} = 3 \\text{ bolts}\n   \\]\n\nFINAL ANSWER: 3",
+        "tokens": 178,
+        "truncated": false,
+        "extracted_answer": "3",
+        "extraction_method": "final_answer"
+      },
+      {
+        "sample_id": 2,
+        "response": "To determine the total number of bolts needed, let's break down the problem step by step:\n\n1. Identify the amount of blue fiber required:\n   - The robe takes 2 bolts of blue fiber.\n\n2. Calculate the amount of white fiber required:\n   - It takes half as much white fiber as blue fiber.\n   - Half of 2 bolts is \\( 2 \\div 2 = 1 \\) bolt of white fiber.\n\n3. Add the bolts of blue fiber and white fiber together to find the total:\n   - 2 bolts (blue fiber) + 1 bolt (white fiber) = 3 bolts.\n\nSo, the total number of bolts needed is 3.\n\nFINAL ANSWER: 3",
+        "tokens": 146,
+        "truncated": false,
+        "extracted_answer": "3",
+        "extraction_method": "final_answer"
+      },
+      {
+        "sample_id": 3,
+        "response": "Let's solve the problem step by step:\n\n1. We know that a robe takes 2 bolts of blue fiber.\n2. We are told that it takes half that much white fiber as blue fiber. Half of 2 bolts is 1 bolt.\n\nSo, the total number of bolts needed is the sum of the bolts of blue fiber and white fiber:\nTotal bolts = Blue fiber bolts + White fiber bolts\nTotal bolts = 2 bolts (blue) + 1 bolt (white)\nTotal bolts = 3 bolts\n\nFINAL ANSWER: 3",
+        "tokens": 112,
+        "truncated": false,
+        "extracted_answer": "3",
+        "extraction_method": "final_answer"
+      },
+      {
+        "sample_id": 4,
+        "response": "To solve the problem, let's follow the steps below:\n\n1. Identify the number of bolts of blue fiber needed.\n2. Calculate the number of bolts of white fiber needed.\n3. Sum the bolts of blue and white fiber to find the total number of bolts required.\n\nStep 1:\nThe number of bolts of blue fiber needed is given as 2.\n\nStep 2:\nThe number of bolts of white fiber needed is half the amount of blue fiber. Therefore,\n\\[\n\\text{Number of bolts of white fiber} = \\frac{1}{2} \\times 2 = 1\n\\]\n\nStep 3:\nSum the bolts of blue and white fiber:\n\\[\n\\text{Total number of bolts} = 2 (\\text{blue}) + 1 (\\text{white}) = 3\n\\]\n\nSo, the final answer is:\nFINAL ANSWER: 3",
+        "tokens": 183,
+        "truncated": false,
+        "extracted_answer": "3",
+        "extraction_method": "final_answer"
+      },
+      {
+        "sample_id": 5,
+        "response": "To solve this problem, let's break it down step by step:\n\n1. Identify the amount of blue fiber needed:\n   - The problem states that it takes 2 bolts of blue fiber.\n\n2. Determine the amount of white fiber needed:\n   - The problem states that it takes half as much white fiber as blue fiber.\n   - Half of 2 bolts of blue fiber is calculated as follows: \n     \\[\n     \\frac{2}{2} = 1 \\text{ bolt of white fiber}\n     \\]\n\n3. Calculate the total amount of fiber (blue and white) needed:\n   - Add the bolts of blue fiber and white fiber together:\n     \\[\n     2 \\text{ bolts of blue fiber} + 1 \\text{ bolt of white fiber} = 3 \\text{ bolts in total}\n     \\]\n\nThe final answer is:\nFINAL ANSWER: 3",
+        "tokens": 184,
+        "truncated": false,
+        "extracted_answer": "3",
+        "extraction_method": "final_answer"
+      }
+    ]
+  },
+  {
+    "model_name": "microsoft/Phi-4-mini-instruct",
+    "question_id": 2,
+    "seed": 44,
+    "reference": "70000",
+    "batch_time_seconds": 22.77,
+    "memory_before_generation_gb": 7.15,
+    "peak_gpu_memory_gb": 7.58,
+    "unique_extracted_answers": 1,
+    "samples": [
+      {
+        "sample_id": 0,
+        "response": "Let's solve this problem step-by-step.\n\n1. **Initial Cost of the House:**\n   Josh buys the house for $80,000.\n\n2. **Repairs Cost:**\n   He spends $50,000 on repairs.\n\n3. **Total Initial Investment:**\n   Total investment = Cost of the house + Cost of repairs\n   \\[\n   \\text{Total initial investment} = \\$80,000 + \\$50,000 = \\$130,000\n   \\]\n\n4. **Increase in Value:**\n   The value of the house increased by 150% due to the repairs.\n\n5. **Calculate the Increase in Value:**\n   Increase in value = 150% of the house's initial value (before repairs)\n   \\[\n   \\text{Increase in value} = 1.5 \\times \\text{Initial value of the house}\n   \\]\n   \\[\n   \\text{Increase in value} = 1.5 \\times \\$80,000 = \\$120,000\n   \\]\n\n6. **Final Value of the House:**\n   Final value of the house = Initial value of the house + Increase in value\n   \\[\n   \\text{Final value of the house} = \\$80,000 + \\$120,000 = \\$200,000\n   \\]\n\n7. **Total Profit:**\n   Total profit = Final value of the house - Total initial investment\n   \\[\n   \\text{Total profit} = \\$200,000 - \\$130,000 = \\$70,000\n   \\]\n\nFINAL ANSWER: 70000",
+        "tokens": 328,
+        "truncated": false,
+        "extracted_answer": "70000",
+        "extraction_method": "final_answer"
+      },
+      {
+        "sample_id": 1,
+        "response": "To solve this problem, we need to calculate the new value of the house after the repairs and then find out the profit Josh made by subtracting the total cost (purchase price plus repairs) from this new value.\n\nStep 1: Calculate the increase in value after repairs.\nThe value of the house increased by 150%, so we find 150% of the purchase price.\n\nIncrease in value = 150% of $80,000\n                   = 1.5 * $80,000\n                   = $120,000\n\nStep 2: Calculate the new value of the house.\nNew value of the house = Original purchase price + Increase in value\n                      = $80,000 + $120,000\n                      = $200,000\n\nStep 3: Calculate the total cost.\nTotal cost = Purchase price + Repairs\n           = $80,000 + $50,000\n           = $130,000\n\nStep 4: Calculate the profit.\nProfit = New value - Total cost\n       = $200,000 - $130,000\n       = $70,000\n\nFINAL ANSWER: 70000",
+        "tokens": 232,
+        "truncated": false,
+        "extracted_answer": "70000",
+        "extraction_method": "final_answer"
+      },
+      {
+        "sample_id": 2,
+        "response": "To find out how much profit Josh made, we need to follow these steps:\n\n1. **Calculate the total initial investment:**\n   Josh bought the house for $80,000 and put in $50,000 in repairs.\n   \\[\n   \\text{Total initial investment} = \\$80,000 + \\$50,000 = \\$130,000\n   \\]\n\n2. **Calculate the increased value of the house:**\n   The house's value increased by 150% due to the repairs.\n   \\[\n   \\text{Increase in value} = 150\\% \\text{ of } \\$80,000 = 1.5 \\times \\$80,000 = \\$120,000\n   \\]\n\n3. **Calculate the new value of the house:**\n   The new value of the house is the original value plus the increase in value.\n   \\[\n   \\text{New value of the house} = \\$80,000 + \\$120,000 = \\$200,000\n   \\]\n\n4. **Calculate the profit made:**\n   The profit is the new value of the house minus the total initial investment.\n   \\[\n   \\text{Profit} = \\$200,000 - \\$130,000 = \\$70,000\n   \\]\n\nSo, the final answer is:\nFINAL ANSWER: 70000",
+        "tokens": 277,
+        "truncated": false,
+        "extracted_answer": "70000",
+        "extraction_method": "final_answer"
+      },
+      {
+        "sample_id": 3,
+        "response": "To find out Josh's profit, we need to follow these steps:\n\n1. Calculate the total cost Josh spent on buying and repairing the house.\n2. Determine the new value of the house after the repairs.\n3. Calculate the profit by subtracting the total cost from the new value of the house.\n\nStep 1: Calculate the total cost.\n- Cost of the house: $80,000\n- Cost of repairs: $50,000\n- Total cost = $80,000 + $50,000 = $130,000\n\nStep 2: Determine the new value of the house.\n- Percentage increase in value: 150%\n- Increase in value = 150% of $80,000\n  = 1.5 * $80,000\n  = $120,000\n- New value of the house = Original value + Increase in value\n  = $80,000 + $120,000\n  = $200,000\n\nStep 3: Calculate the profit.\n- Profit = New value of the house - Total cost\n  = $200,000 - $130,000\n  = $70,000\n\nFINAL ANSWER: 70000",
+        "tokens": 244,
+        "truncated": false,
+        "extracted_answer": "70000",
+        "extraction_method": "final_answer"
+      },
+      {
+        "sample_id": 4,
+        "response": "To solve this problem, follow these steps:\n\n1. Calculate the total cost Josh incurred, including the purchase price and repairs:\n   Total Cost = Purchase Price + Repairs\n   Total Cost = $80,000 + $50,000\n   Total Cost = $130,000\n\n2. Calculate the increased value of the house after the repairs, given that the value increased by 150%:\n   Increase in Value = 150% of the Purchase Price\n   Increase in Value = 1.5 * $80,000\n   Increase in Value = $120,000\n\n3. Calculate the new value of the house after the increase:\n   New Value = Purchase Price + Increase in Value\n   New Value = $80,000 + $120,000\n   New Value = $200,000\n\n4. Calculate the total profit Josh made by subtracting his total cost from the new value of the house:\n   Profit = New Value - Total Cost\n   Profit = $200,000 - $130,000\n   Profit = $70,000\n\nFINAL ANSWER: 70000",
+        "tokens": 225,
+        "truncated": false,
+        "extracted_answer": "70000",
+        "extraction_method": "final_answer"
+      },
+      {
+        "sample_id": 5,
+        "response": "Step 1: Calculate the total investment by Josh.\nJosh buys a house for $80,000 and puts in $50,000 in repairs, so his total investment is $80,000 + $50,000 = $130,000.\n\nStep 2: Calculate the increased value of the house.\nThe increase in value is 150% of the initial value ($80,000), so the increase is 1.5 * $80,000 = $120,000.\n\nStep 3: Calculate the final value of the house after the increase.\nThe final value of the house is the initial value plus the increase, so it is $80,000 + $120,000 = $200,000.\n\nStep 4: Calculate the profit Josh made.\nThe profit is the final value of the house minus the total investment, so the profit is $200,000 - $130,000 = $70,000.\n\nFINAL ANSWER: 70000",
+        "tokens": 196,
+        "truncated": false,
+        "extracted_answer": "70000",
+        "extraction_method": "final_answer"
+      }
+    ]
+  }
+]

@@ -1,0 +1,58 @@
+{
+  "voting_rule": "plurality: most frequent valid extracted answer; top-count tie/no valid votes => incorrect",
+  "main_split_tasks": 200,
+  "conditions": {
+    "A": {
+      "correct": 178,
+      "total": 200,
+      "accuracy_percent": 89.0
+    },
+    "B": {
+      "correct": 181,
+      "total": 200,
+      "accuracy_percent": 90.5,
+      "ties": 9,
+      "accuracy_non_tied_percent": 94.76439790575917
+    },
+    "C": {
+      "correct": 184,
+      "total": 200,
+      "accuracy_percent": 92.0,
+      "ties": 6,
+      "accuracy_non_tied_percent": 94.84536082474227
+    }
+  },
+  "B_vs_C_mcnemar": {
+    "B_correct_C_wrong": 5,
+    "C_correct_B_wrong": 8,
+    "two_sided_exact_p": 0.5810546875
+  },
+  "per_model_main_split": {
+    "Phi-4-mini-instruct": {
+      "individual_sample_correct": 1041,
+      "responses": 1200,
+      "invalid": 21,
+      "truncated": 13,
+      "mean_tokens_per_response": 227.47916666666666
+    },
+    "Qwen2.5-3B-Instruct": {
+      "individual_sample_correct": 991,
+      "responses": 1200,
+      "invalid": 60,
+      "truncated": 65,
+      "mean_tokens_per_response": 306.305
+    },
+    "Llama-3.2-3B-Instruct": {
+      "individual_sample_correct": 903,
+      "responses": 1200,
+      "invalid": 80,
+      "truncated": 23,
+      "mean_tokens_per_response": 224.915
+    }
+  },
+  "mean_generated_tokens_per_task": {
+    "A": 225.495,
+    "B": 1364.875,
+    "C": 1514.59
+  }
+}

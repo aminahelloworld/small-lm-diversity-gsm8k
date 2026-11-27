@@ -1,0 +1,9 @@
+{
+  "python": "3.13.16",
+  "torch": "2.11.0+cu130",
+  "transformers": "5.24.1",
+  "accelerate": "1.16.0",
+  "datasets": "5.2.0",
+  "gpu": "Tesla T4",
+  "visible_gpus": 1
+}
