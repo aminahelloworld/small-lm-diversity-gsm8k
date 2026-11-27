@@ -5,16 +5,16 @@ Reproducibility package for the Student Research Challenge paper
 (Architecture of Computers, Vistula University, 2026). Author: Amina Nurlanova.
 
 ## Research question
-With the total number of responses held constant (6), does majority voting over answers from **three different small LMs**
-(2 each) improve GSM8K accuracy compared with majority voting over **6 answers from the single best small LM**?
+With the total number of responses held constant (6), does plurality voting over answers from **three different small LMs**
+(2 each) improve GSM8K accuracy compared with plurality voting over **6 answers from the single best small LM**?
 
 | Condition | Answers | Aggregation |
 |---|---|---|
 | A: single answer | Phi-4-mini, sample 0 | none |
-| B: repeated sampling | Phi-4-mini, samples 0-5 | majority vote |
-| C: model diversity | Phi-4-mini, Qwen2.5-3B, Llama-3.2-3B, samples 0-1 each | majority vote |
+| B: repeated sampling | Phi-4-mini, samples 0-5 | plurality vote |
+| C: model diversity | Phi-4-mini, Qwen2.5-3B, Llama-3.2-3B, samples 0-1 each | plurality vote |
 
-**Voting rule.** "Majority vote" in this project means a *plurality* vote: the most frequent valid
+**Voting rule (plurality vote).** The earlier term "majority vote" in `analysis_plan.md` means a *plurality* vote: the most frequent valid
 (extractable) answer wins, even if it has fewer than half of the votes. If two or more answers share the
 highest count, the task is a tie; ties count as incorrect in the primary analysis. Invalid answers do not vote.
 
