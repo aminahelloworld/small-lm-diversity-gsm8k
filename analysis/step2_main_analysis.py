@@ -78,7 +78,7 @@ def answers(m, q, parser):
 
 # ---------------------------------------------------------------- voting
 def vote(ans):
-    """Majority vote over valid answers. Returns (prediction or None, is_tie)."""
+    """Plurality vote over valid answers (most frequent valid answer; shared top count = tie). Returns (prediction or None, is_tie)."""
     valid = [a for a in ans if a is not None]
     if not valid:
         return None, False
